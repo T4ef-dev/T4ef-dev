@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hey, I'm Taef Asadi!
 
-<!--
-**T4ef-dev/T4ef-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🐍 Python Developer in Progress | Student | Tech Enthusiast
 
-Here are some ideas to get you started:
+I'm a student passionate about programming and technology. I enjoy learning Python, solving problems, and building projects to improve my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Completed **Object-Oriented Programming (OOP)**
+- 🚀 Completed **Advanced Python**
+- 🌱 Currently learning **Tkinter** and GUI development
+- 💻 Building Python projects and exploring new ideas
+- 🎯 Working towards becoming a skilled software developer
+
+### 🛠️ Skills & Technologies
+
+- **Python** — Intermediate learning journey
+- **Object-Oriented Programming (OOP)**
+- **Advanced Python concepts**
+- **Tkinter** — Currently learning
+- **Jupyter Notebook**
+
+### 📌 Featured Project
+
+**[Python Bank Management System](https://github.com/T4ef-dev/python-bank-management-system)**
+
+A project demonstrating my Python and OOP knowledge, featuring an original implementation and an improved version.
+
+### 📈 My Journey
+
+I'm constantly learning, experimenting, and improving my programming skills. This GitHub profile is where I share my projects and document my journey as a developer.
+
+**One project at a time. One step closer to my goals! 🚀**
+
+Thanks for visiting my profile! ⭐
